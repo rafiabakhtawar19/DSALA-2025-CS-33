@@ -139,7 +139,7 @@ int main()
     while(true)
     {
         cout<<"\n1.Create Table\n";
-        cout<<"2.Insert\n";
+        cout<<"2.Insert Table\n";
         cout<<"3.Select\n";
         cout<<"4.Save\n";
         cout<<"5.Exit\n";
