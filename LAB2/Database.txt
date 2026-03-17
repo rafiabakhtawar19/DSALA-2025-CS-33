@@ -1,0 +1,6 @@
+Table users
+id int 1
+name string 2
+age int 0
+DATA
+1 ali 20 
