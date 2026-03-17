@@ -17,7 +17,6 @@ int main()
 
     while (top <= bottom && left <= right)
     {
-        // Left to Right
         for (int i = left; i <= right; i++)
             matrix[top][i] = num++;
         top++;
